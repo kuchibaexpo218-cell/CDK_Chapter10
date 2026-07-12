@@ -8,7 +8,7 @@ export class GithubOidcSampleStack extends cdk.Stack {
 
     new GitHubActionsOidc(this, 'GitHubActionsOidc',{
       gitHubOwner: 'kuchibaexpo218-cell',
-      gitHubRepo: 'CDK_Chapter10',
+      gitHubRepo: 'Test2',
     });
   }
 }
